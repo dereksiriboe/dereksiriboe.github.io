@@ -34,6 +34,34 @@
         "url": "https://open.spotify.com/playlist/7hA56GBz3EJtNGIMP27U9p",
         "size": "playlist"
       }
+    ],
+    [
+      {
+        "type": "spotify",
+        "url": "https://open.spotify.com/playlist/0OUDdDRLCN6v4JPdTbgtAJ",
+        "size": "playlist"
+      }
+    ],
+    [
+      {
+        "type": "spotify",
+        "url": "https://open.spotify.com/playlist/3SNxqo9SzzNmlwnMwc4caQ",
+        "size": "playlist"
+      }
+    ],
+    [
+      {
+        "type": "spotify",
+        "url": "https://open.spotify.com/playlist/7h5QfrindPayAOW8zrtGeQ",
+        "size": "playlist"
+      }
+    ],
+    [
+      {
+        "type": "spotify",
+        "url": "https://open.spotify.com/playlist/1aKlxDemqedLr599Mvwfd6",
+        "size": "playlist"
+      }
     ]
   ]
 }
